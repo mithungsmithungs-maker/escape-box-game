@@ -1,5 +1,6 @@
 /* src/App.css */
 * {
+  color: rgb(21, 8, 106);
   box-sizing: border-box;
   margin: 0;
   padding: 0;
@@ -7,7 +8,7 @@
 }
 
 body {
-  background: radial-gradient(circle at top, #f7f7ff, #e4e4ff);
+  background: radial-gradient(circle at top, #754788, #425f90);
 }
 
 /* App shell */
@@ -155,7 +156,7 @@ body {
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  max-width: 800px;
+  max-width: 1200px;
   width: 100%;
   margin: 0 auto;
 }
@@ -197,6 +198,7 @@ input[type="number"] {
   border-radius: 6px;
   border: 1px solid #ccc;
   min-width: 80px;
+  background: #fff;
 }
 
 button {
@@ -235,7 +237,7 @@ button:disabled {
   height: 500px;
   border-radius: 10px;
   border: 2px dashed #ccc;
-  background: linear-gradient(rgb(181, 205, 227), rgb(212, 168, 238));
+  background: linear-gradient(rgb(132, 186, 237), rgb(212, 168, 238));
   overflow: hidden;
 }
 

@@ -1,9 +1,9 @@
-// src/App.jsx
 import React, { useState } from "react";
 import EscapeBoxGame from "./games/EscapeBoxGame";
 import ClickSpeedGame from "./games/ClickSpeedGame";
 import GameCard from "./components/GameCard";
 import StatsBar from "./components/StatsBar";
+import "./App.css";
 
 function App() {
   const [selectedGame, setSelectedGame] = useState("escape-box");
